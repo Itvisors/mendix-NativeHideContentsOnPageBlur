@@ -6,8 +6,8 @@ package nativemobileresources.proxies;
 
 public enum PictureSource
 {
-	camera("ec0300a6-0d3a-4884-aad2-10250a8d5ed6"),
-	imageLibrary("f34c4180-1f83-4c99-a3b2-a13d0b66f5e2");
+	camera("ea807d58-d656-4ec3-8ef0-96fa7462b757"),
+	imageLibrary("6d899ca2-dc83-4052-9504-8b11d5e9d721");
 
 	private final java.lang.String i18nCaptionKey;
 	

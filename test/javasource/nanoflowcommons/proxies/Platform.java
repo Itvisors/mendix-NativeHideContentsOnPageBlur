@@ -6,9 +6,9 @@ package nanoflowcommons.proxies;
 
 public enum Platform
 {
-	Web("6212f74b-4125-463f-b187-2606b5d23ef8"),
-	Native_mobile("b4f43169-c178-4695-acf4-6b96c42e1ede"),
-	Hybrid_mobile("1682de67-f548-4692-947e-e01ad1148042");
+	Web("69be48a2-f003-4759-b9ba-311c064a8552"),
+	Native_mobile("88899730-8822-4d9d-a222-6d0503ae8f1a"),
+	Hybrid_mobile("a220c3df-5165-4e68-b26c-02c84aee13b3");
 
 	private final java.lang.String i18nCaptionKey;
 	

@@ -6,11 +6,11 @@ package nativemobileresources.proxies;
 
 public enum Enum_PermissionStatus
 {
-	unavailable("28981d6b-6e7c-45e1-ba13-11ff1c432f41"),
-	denied("07e4ef4e-a427-438c-96e1-2b45eb790f94"),
-	limited("b55c7815-2bff-4773-a376-6945e09d584b"),
-	granted("6faa6d49-5065-4725-a8e5-82bab2f576c6"),
-	blocked("196986be-891c-4a6f-8277-daa0d2949d1b");
+	unavailable("e441c278-d834-4f0a-a1a6-0b5807325a3f"),
+	denied("ecba2bbc-ab75-44bd-9e42-5762ed9951bb"),
+	limited("aaa6fd83-b567-498d-903f-a5dbb194332e"),
+	granted("8a38f136-4fd3-49a1-b784-843feafa3ed3"),
+	blocked("33749595-8d55-4f2f-9a84-110437199fb2");
 
 	private final java.lang.String i18nCaptionKey;
 	

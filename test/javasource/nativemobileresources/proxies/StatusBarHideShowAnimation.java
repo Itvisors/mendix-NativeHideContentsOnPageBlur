@@ -6,9 +6,9 @@ package nativemobileresources.proxies;
 
 public enum StatusBarHideShowAnimation
 {
-	none("10c09b60-66e2-4f7b-9a18-677d621fb4fc"),
-	fade("859ae431-474a-4d07-8ff0-cc0c1761b5d7"),
-	slide("a54ce2a3-fb77-4cf7-a7e2-8d6fb53c257e");
+	none("10426540-3388-434f-9c9c-2ea8ca53d79d"),
+	fade("0f4ea0b3-4e7e-4e35-a83a-0038f9516a7c"),
+	slide("380d3388-ce95-4c41-8b0b-6a6a3f99fb9f");
 
 	private final java.lang.String i18nCaptionKey;
 	

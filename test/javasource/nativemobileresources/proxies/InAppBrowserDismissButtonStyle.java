@@ -6,9 +6,9 @@ package nativemobileresources.proxies;
 
 public enum InAppBrowserDismissButtonStyle
 {
-	done("fd7d9848-095e-45f0-bdf3-d250bdb7fd12"),
-	close("1d21d7dd-6d24-4ca1-9f13-7bbd24f9fcc6"),
-	cancel("4ed4bc7b-b20d-4a02-8a1c-5e0a10f986a2");
+	done("2fc8bd00-951e-436b-ae58-4f3cdda10d10"),
+	close("39868297-ca24-47a2-a4b2-9887f2e0d909"),
+	cancel("0417e18c-6ec6-4f88-8fd8-1b2eb54f5241");
 
 	private final java.lang.String i18nCaptionKey;
 	

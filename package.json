@@ -1,7 +1,7 @@
 {
   "name": "nativehidecontentsonpageblur",
   "widgetName": "NativeHideContentsOnPageBlur",
-  "version": "5.0.0",
+  "version": "6.0.0",
   "description": "Native hide contents on page blur",
   "copyright": "Aiden 2024",
   "author": "Marcel Groeneweg",
@@ -22,21 +22,26 @@
     "release": "pluggable-widgets-tools release:native"
   },
   "devDependencies": {
-    "@mendix/pluggable-widgets-tools": "11.12.0"
+    "@mendix/pluggable-widgets-tools": "^11.16.2"
   },
   "dependencies": {
-    "@react-navigation/native": "7.2.4"
+    "@react-navigation/native": "7.5.0"
   },
   "resolutions": {
-    "react": "19.0.0",
-    "react-native": "0.78.2",
-    "@types/react": "19.0.0",
-    "@types/react-native": "0.78.2"
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "react-native": "~0.88.0"
   },
   "overrides": {
-    "react": "19.0.0",
-    "react-native": "0.78.2",
-    "@types/react": "19.0.0",
-    "@types/react-native": "0.78.2"
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "react-native": "~0.88.0",
+    "glob@<=14.0.5": "^14.0.6",
+    "minimatch@7.0.0 - 11.0.7": "^11.0.8",
+    "css-what@2.0.0 - 8.0.0": "^8.1.0"
   }
 }

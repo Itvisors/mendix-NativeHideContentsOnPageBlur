@@ -1,5 +1,5 @@
-import { useCallback } from "react";
 import { NavigationEventReceiver } from "./components/NavigationEventReceiver";
+import { useCallback } from "react";
 
 export function NativeHideContentsOnPageBlur(props) {
     const { onFocusAction, onBlurAction } = props;
